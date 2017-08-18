@@ -4,4 +4,3 @@ Over the summer at Savioke, I developed a more simple POC for the remind-bot for
 ## The Solution
 My solution was to use a 3D model of Savioke's flagship product, Relay, and install speakers and lights inside of it to generate noises and lights when Steve had two minutes left in his meeting. 
 
-file:///home/mcheng/Desktop/IMG_1588.JPG

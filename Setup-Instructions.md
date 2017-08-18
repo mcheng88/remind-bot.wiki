@@ -1,9 +1,8 @@
-Instructions for if everything isn’t set up properly. 
-Accessing the Pi:
-ssh pi@10.50.3.222
-password: 298sunnyvale
+# Instructions for if everything isn’t set up properly. 
+## Accessing the Pi:
+< To be inserted when I actually get a Raspi >
  
-Account Setup:
+## Account Setup:
 cd reminder
 ls -a | grep credentials.dat
 If nothing shows up, then there is no account associated with the API. 
@@ -23,16 +22,16 @@ There should now be a credentials.dat file.
 less reminder.log
 Go to the end of the reminder.log file, your events should show up in the logs. 
 
-Wiring:
+## Wiring:
 
 Red wire on GPIO14 on pin 8, black wire on Ground on pin 9.
 
-In the event that mcheng@savioke.com no longer works properly:
+## Generating Developer Keys:
 Follow Step 1 to create a client_secret.json file:
 https://developers.google.com/google-apps/calendar/quickstart/python
 Copy that file into the ~/reminders directory of the pi. It should automatically be set up properly. 
 
-Running the Program:
+## Running the Program:
 Python script to poll for reminders is ~/reminder/gcalnotifier.py
 To run, use python gcalnotifier.py &
 All standard out and notifications should log to reminder.log, saved for 3 days and rolling over at midnight. 

@@ -23,7 +23,7 @@ less reminder.log
 Go to the end of the reminder.log file, your events should show up in the logs. 
 
 ## Wiring:
-
+![](http://www.raspberrypi-spy.co.uk/wp-content/uploads/2012/06/Raspberry-Pi-GPIO-Layout-Model-B-Plus-rotated-2700x900.png)
 Red wire on GPIO14 on pin 8, black wire on Ground on pin 9.
 
 ## Generating Developer Keys:
